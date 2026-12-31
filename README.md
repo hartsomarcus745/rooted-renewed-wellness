@@ -1,1 +1,1 @@
-# rooted-renewed-wellness
+Rooted Wellness 
