@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rooted Wellness | Faith, Compassion & Growth</title>
+
+<style>
+:root {
+  --green: #123c2c;
+  --green2: #24583d;
+  --cream: #f8f5ea;
+  --gold: #d4b875;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: #243b2d;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+header {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+header h1 {
+  font-size: clamp(40px, 8vw, 76px);
+  font-weight: normal;
+  margin: 10px 0;
+}
+
+.tagline {
+  color: #f0dfb0;
+  font-style: italic;
+  font-size: 19px;
+}
+
+.tree {
+  width: min(100%, 420px);
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+nav {
+  background: #0b2e21;
+  text-align: center;
+  padding: 15px 8px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin: 5px 10px;
+}
+
+main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 20px;
+}
+
+section {
+  padding: 35px 10px;
+  border-bottom: 1px solid #ddd5bc;
+}
+
+h2 {
+  color: var(--green2);
+  font-size: 34px;
+  font-weight: normal;
+}
+
+h3 {
+  color: var(--green2);
+}
+
+.highlight {
+  color: var(--green2);
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.signature {
+  font-style: italic;
+  font-size: 23px;
+  color: var(--green2);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e4ddc8;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 12px #123c2c12;
+}
+
+.price {
+  color: var(--green2);
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.button {
+  display: inline-block;
+  background: var(--green2);
+  color: white;
+  padding: 14px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.note {
+  background: #eee9d7;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+footer {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+footer a {
+  color: #f0dfb0;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 15px;
+  }
+
+  section {
+    padding: 25px 5px;
+  }
+
+  h2 {
+    font-size: 29px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<!-- Mature rooted tree illustration -->
+<svg class="tree"
+     viewBox="0 0 500 330"
+     role="img"
+     aria-label="Mature tree with spreading branches and deep roots">
+
+<g fill="none"
+   stroke-linecap="round"
+   stroke-linejoin="round">
+
+<!-- Roots -->
+<g stroke="#c9ad77" stroke-width="7">
+<path d="M250 240 Q210 265 145 280 T45 315"/>
+<path d="M250 240 Q285 270 355 285 T455 315"/>
+<path d="M250 245 Q220 285 190 325"/>
+<path d="M250 245 Q280 285 310 325"/>
+<path d="M250 250 L250 328"/>
+<path d="M235 255 Q175 275 100 305"/>
+<path d="M265 255 Q325 275 400 305"/>
+</g>
+
+<!-- Trunk -->
+<path d="M226 250
+Q240 190 225 140
+Q210 100 175 75
+M274 250
+Q260 190 275 140
+Q290 100 325 75
+M250 250 L250 80"
+stroke="#d4b875"
+stroke-width="22"/>
+
+<!-- Branches -->
+<g stroke="#d4b875" stroke-width="10">
+<path d="M250 170 Q180 120 105 115"/>
+<path d="M250 160 Q320 105 400 110"/>
+<path d="M245 125 Q190 70 135 45"/>
+<path d="M255 125 Q315 65 365 45"/>
+<path d="M250 100 Q250 55 250 20"/>
+</g>
+
+</g>
+
+<!-- Canopy -->
+<g fill="#81a978">
+<circle cx="105" cy="105" r="38"/>
+<circle cx="145" cy="65" r="45"/>
+<circle cx="195" cy="45" r="48"/>
+<circle cx="250" cy="40" r="53"/>
+<circle cx="305" cy="45" r="48"/>
+<circle cx="355" cy="65" r="45"/>
+<circle cx="395" cy="105" r="38"/>
+<circle cx="175" cy="115" r="50"/>
+<circle cx="250" cy="105" r="58"/>
+<circle cx="325" cy="115" r="50"/>
+</g>
+
+<g fill="#426f49" opacity=".7">
+<circle cx="130" cy="105" r="25"/>
+<circle cx="215" cy="85" r="32"/>
+<circle cx="285" cy="80" r="32"/>
+<circle cx="370" cy="105" r="25"/>
+</g>
+
+</svg>
+
+<h1>Rooted Wellness</h1>
+
+<p class="tagline">
+Rooted in Faith. Growing in Wellness.
+Blossoming with Purpose.
+</p>
+
+<p>Come as you are. Your story matters here.</p>
+
+</header>
+
+<nav>
+<a href="#welcome">Welcome</a>
+<a href="#story">Our Story</a>
+<a href="#founder">Founder</a>
+<a href="#services">Coaching</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="welcome">
+
+<h2>Welcome to Rooted Wellness</h2>
+
+<p class="highlight">
+Come as you are. Your story matters here.
+</p>
+
+<p>
+Life isn't always easy. Sometimes we're growing,
+sometimes we're struggling, and sometimes we're
+simply doing our best to make it through another day.
+</p>
+
+<p>
+At Rooted Wellness, you don't have to pretend
+everything is okay.
+</p>
+
+<p>
+Whether you're rebuilding your life, working toward
+better wellness, looking for encouragement, or simply
+needing someone to listen, you're welcome here.
+</p>
+
+<p class="highlight">
+You matter. Your struggles matter. And even your
+smallest victories deserve to be celebrated.
+</p>
+
+</section>
+
+<section id="story">
+
+<h2>Every Story Matters</h2>
+
+<h3>The Lesson of Two Cups of Milk</h3>
+
+<p>
+Years ago, a friend shared something with me
+that I've never forgotten.
+</p>
+
+<p>
+Imagine you have a cup of milk, and I have
+a cup of milk.
+</p>
+
+<p>
+If I spill mine, I might shrug my shoulders
+and move
